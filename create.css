@@ -1,0 +1,324 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #031119f3;
+}
+
+.bbcolor {
+  background-color: #031119;
+
+}
+
+.bcnav {
+  background-color: #1b262c;
+  color: white;
+}
+
+.bcnav ul li a {
+  color: white;
+}
+
+.bcnav ul li a:hover {
+  color: #e3a127;
+}
+
+.bigbut {
+  border: none;
+  background-color: #e3a127;
+  transition: all 0.5s ease;
+}
+
+.bigbut:hover,
+.arrowup:hover {
+  background-color: #b88323;
+}
+
+.creades h1 {
+  color: #e0e9f2;
+}
+
+.diline {
+  width: 60%;
+  height: 2px;
+  background-color: #0f1d24;
+}
+
+.ddp {
+  color: #a4a499;
+}
+
+.exbut {
+  border: 1px solid #a4a499;
+  background-color: #031119;
+  color: #e0e9f2;
+  font-size: 15px;
+  transition: all 1s ease-in;
+}
+
+.exbut:hover,
+.arrosty i:hover {
+  background-color: #e3a127;
+  color: white;
+  border: none;
+}
+
+.imageani {
+  animation: whytrans 5s ease 1s infinite alternate both;
+}
+
+@keyframes whytrans {
+  0% {
+    transform: translateY(10px);
+  }
+
+  100% {
+    transform: translateY(30px);
+  }
+
+}
+
+.posnum {
+  border: 1px solid #424240;
+  background: linear-gradient(rgba(4, 13, 27, 0.342));
+  float: right;
+
+}
+
+.whodiv {
+  position: relative;
+  width: 100%;
+}
+
+.fivek {
+  position: absolute;
+  bottom: 0px;
+  width: 100%;
+}
+
+.arrowup {
+  border-radius: 50%;
+  color: white;
+  background-color: #e3a127;
+  transition: all 0.5s ease;
+}
+
+.rigline {
+  width: 7vw;
+  height: 1px;
+  background-color: #e3a127;
+}
+
+.roundimg {
+  background: url(media/about-portrait-1.webp);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  border-radius: 10px;
+  position: relative;
+}
+
+.impos {
+  color: white;
+  background-color: #e3a127;
+  width: 40%;
+  border-radius: 15px;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.wep {
+  color: #cdcfc5;
+}
+
+.collon,
+.coll {
+  background-color: #1b262c;
+  transition: all 0.5s ease;
+}
+
+.collon i {
+  color: #e3a127;
+  font-size: 30px;
+}
+
+.arrosty i {
+  background-color: #1b262c;
+  color: black;
+  font-size: 20px;
+  border-radius: 50%;
+  transition: all 1s ease-in;
+}
+
+.roud {
+  border-radius: 50%;
+}
+
+.yelstyle {
+  color: #e3a127;
+}
+
+.modpos {
+  position: relative;
+  transition: all 2s ease;
+}
+
+.modpos:hover .arrowbel {
+  display: flex;
+}
+
+.arrowbel {
+  border-radius: 50%;
+  color: white;
+  background-color: #e3a127;
+  transition: all 0.5s ease;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: none;
+}
+
+.smistyle {
+  border: 2px solid #17242b;
+  transition: all 0.5s ease;
+}
+
+.smistyle:hover {
+  background-color: #17242b;
+}
+
+.fruicon {
+  color: #e3a127;
+  font-size: 40px;
+
+}
+
+.frui {
+  background-color: #1a1f1a;
+}
+
+/* .gridline {
+  width: 1px;
+  height: 100vh;
+  background-color: #424240;
+} */
+
+.knowicon {
+  width: 90px;
+  height: 90px;
+  color: #e3a127;
+  font-size: 40px;
+  border: 1px solid #b88323;
+  text-align: center;
+  border-radius: 50%;
+  background-color: #1b262c;
+}
+
+.miscbg {
+  background-color: #0a1519;
+}
+
+.missbut {
+  border: none;
+  color: #e3a127;
+  background-color: #20231a;
+  font-size: 12px;
+}
+
+.markch {
+  color: #e3a127;
+  font-size: 17px;
+}
+
+.coll:hover,
+.collon:hover {
+  transform: translateY(-3px);
+}
+
+.freesty {
+  color: #e3a127;
+  border: 1px solid #b88323;
+  background-color: #0a1519;
+  transition: all 0.5s ease;
+}
+
+.freesty:hover {
+  color: white;
+  background-color: #e3a127;
+  transform: translateY(-3px);
+}
+
+.cardcon {
+  background-color: #2f322c;
+  color: #b88323;
+  font-size: 20px;
+}
+
+.fiwell {
+  background-color: #1b262c;
+}
+
+.smilpos {
+  position: relative;
+}
+
+.smilfix {
+  position: absolute;
+  width: 100%;
+  bottom: 90px;
+  left: 50px;
+  animation: whytrans 5s ease 1s infinite alternate both;
+}
+
+.secol {
+  background-color: #16262f;
+}
+
+.clearicon {
+  border: none;
+  background-color: #1b262c;
+  transition: all 0.5s ease;
+  color: white;
+}
+
+.clearicon:hover {
+  background-color: #20231a;
+  color: #e3a127;
+  transform: translateY(-3px);
+}
+
+.condes:hover {
+  color: white;
+  background-color: #e3a127;
+  transition: all 0.5s ease;
+  transform: translateY(-3px);
+}
+
+.surpros {
+  position: relative;
+}
+
+.crazpos {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: none;
+}
+
+.surpros:hover .crazpos {
+  display: block;
+}
+
+
+
+
+
+@media(max-width:900px) {
+  .noshow {
+    display: none;
+  }
+}
